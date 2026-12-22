@@ -1,4 +1,4 @@
-# Project 2 — ML-Based Network Intrusion Detection and Anomaly Analysis
+# ML-Based Network Intrusion Detection and Anomaly Analysis
 
 A defensive network-monitoring college project that ingests Zeek `conn.log` JSON records, extracts flow-level features, and combines a supervised Random Forest classifier with an Isolation Forest anomaly detector.
 
