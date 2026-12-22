@@ -44,7 +44,7 @@ Random Forest        Isolation Forest
 ## 3. Folder structure
 
 ```text
-project2-network-intrusion-ai/
+network-intrusion-ai/
 ├── README.md
 ├── pyproject.toml
 ├── requirements.txt
